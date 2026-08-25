@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Houston</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- notifications -->
+  <div id="notify-stack"></div>
+
+  <!-- sky chat -->
+  <div id="skychat">
+    <div id="skychat-messages"></div>
+    <div id="skychat-inputwrap" class="hidden">
+      <div class="sc-hint">ENTER to send · ESC to close</div>
+      <input id="skychat-input" maxlength="200" placeholder="Say something to the city..." autocomplete="off">
+    </div>
+  </div>
+
+  <!-- kick/ban/warn modal -->
+  <div id="modal-backdrop" class="hidden">
+    <div id="modal" class="glass"></div>
+  </div>
+
+  <!-- admin menu -->
+  <div id="admin" class="hidden">
+    <div id="admin-panel" class="glass">
+      <div id="admin-head">
+        <div id="admin-me">
+          <img id="me-avatar" src="" alt="">
+          <div>
+            <div id="me-name"></div>
+            <div id="me-sub"></div>
+          </div>
+        </div>
+        <div id="admin-title">HOUSTON</div>
+        <button id="admin-close" title="Close (ESC)">✕</button>
+      </div>
+      <div id="admin-body">
+        <nav id="admin-nav"></nav>
+        <main id="admin-main"></main>
+      </div>
+    </div>
+  </div>
+
+<script src="app.js"></script>
+</body>
+</html>
